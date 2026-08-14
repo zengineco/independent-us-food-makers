@@ -1,0 +1,26 @@
+{
+  "name": "independent-us-food-makers",
+  "title": "Independent US Food Makers",
+  "description": "Independent, non-conglomerate American food producers that ship direct to consumers, including halal- and kosher-certified makers recorded with their named certifying authority.",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0" }],
+  "homepage": "https://www.5best2buy.com/data/",
+  "version": "1.0.0",
+  "keywords": ["food", "independent", "small-batch", "united states", "direct-to-consumer", "halal", "kosher", "certification", "food producers"],
+  "resources": [
+    { "name": "independent-makers", "path": "data/independent-makers.csv", "format": "csv", "mediatype": "text/csv",
+      "schema": { "fields": [
+        { "name": "maker", "type": "string" }, { "name": "city", "type": "string" },
+        { "name": "state", "type": "string" }, { "name": "categories", "type": "string" },
+        { "name": "url", "type": "string", "format": "uri" } ] } },
+    { "name": "halal-certified", "path": "data/halal-certified.csv", "format": "csv", "mediatype": "text/csv",
+      "schema": { "fields": [
+        { "name": "maker", "type": "string" }, { "name": "certifier", "type": "string" },
+        { "name": "city", "type": "string" }, { "name": "state", "type": "string" },
+        { "name": "categories", "type": "string" }, { "name": "url", "type": "string", "format": "uri" } ] } },
+    { "name": "kosher-certified", "path": "data/kosher-certified.csv", "format": "csv", "mediatype": "text/csv",
+      "schema": { "fields": [
+        { "name": "maker", "type": "string" }, { "name": "certifier", "type": "string" },
+        { "name": "city", "type": "string" }, { "name": "state", "type": "string" },
+        { "name": "categories", "type": "string" }, { "name": "url", "type": "string", "format": "uri" } ] } }
+  ]
+}
