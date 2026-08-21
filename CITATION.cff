@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Independent US Food Makers"
+message: "If you use this dataset, please cite it using these metadata."
+type: dataset
+authors:
+  - given-names: Vincent
+    family-names: Gonzalez
+    orcid: "https://orcid.org/0009-0005-3640-014X"
+    email: vincegonzalez@me.com
+repository-code: "https://github.com/vince-gonzalez/independent-us-food-makers"
+url: "https://www.5best2buy.com/data/"
+abstract: >-
+  Three open datasets of independent, non-conglomerate American food producers
+  that ship direct to consumers: 1,467 makers across 47 states, 33
+  halal-certified makers, and 58 kosher-certified makers. Every record was
+  researched and verified individually rather than scraped from a directory.
+
+  The two certification files name the issuing authority for each maker, which
+  public datasets of certified food producers rarely record. Five halal
+  authorities and twelve kosher authorities appear across the two files.
+
+  CSV and JSON, with a Frictionless Data descriptor carrying the schema for
+  each resource. Maintained: the dataset grows as makers are verified, and each
+  release is a version under one concept DOI.
+keywords:
+  - food producers
+  - direct-to-consumer
+  - independent business
+  - halal certification
+  - kosher certification
+  - certifying authority
+  - United States
+  - open data
+license: CC-BY-4.0

@@ -1,0 +1,26 @@
+{
+  "title": "Independent US Food Makers: direct-to-consumer producers, with named halal and kosher certifying authorities",
+  "description": "<p>Three open datasets covering independent, non-conglomerate American food producers that ship direct to consumers. <strong>1,558 records across 47 states.</strong> Every record was researched and verified individually rather than scraped from a directory.</p><p><strong>What is unusual here is the certification data.</strong> Public datasets of halal- and kosher-certified food producers rarely record <em>which body issued the certification</em>, which is the part that carries the meaning: a certification is only as informative as the authority behind it. Both files name the certifier per maker. The halal set spans 5 certifying authorities (HFSAA 13, IFANCA 8, Islamic Services of America 7, Halal Transactions of Omaha 3, and one other); the kosher set spans 12 (Orthodox Union 27, Star-K 12, Chicago Rabbinical Council 4, EarthKosher 3, and eight others).</p><table><tr><th>Resource</th><th>Records</th></tr><tr><td>independent-makers</td><td>1,467</td></tr><tr><td>halal-certified</td><td>33</td></tr><tr><td>kosher-certified</td><td>58</td></tr></table><p>Fields: maker, city, state, categories, url — plus <code>certifier</code> on the two certification files. Provided as CSV and JSON, with a <a href=\"https://specs.frictionlessdata.io/data-package/\">Frictionless Data</a> <code>datapackage.json</code> carrying the schema for each resource.</p><p>The <code>categories</code> field records which editorial shelf a maker appears on at 5best2buy.com rather than a formal taxonomy; there are 781 such shelves across the main file.</p><p><strong>This is a living dataset.</strong> It grows as makers are found and verified, and each release is a new version under the same concept DOI. Cite the concept DOI to refer to the dataset as it stands; cite a version DOI to refer to the state on a given date. Corrections and additions are welcome as issues or pull requests on the repository.</p>",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Gonzalez, Vincent",
+      "orcid": "0009-0005-3640-014X"
+    }
+  ],
+  "keywords": [
+    "food producers",
+    "direct-to-consumer",
+    "independent business",
+    "small-batch food",
+    "halal certification",
+    "kosher certification",
+    "certifying authority",
+    "United States",
+    "open data",
+    "Frictionless Data"
+  ]
+}
